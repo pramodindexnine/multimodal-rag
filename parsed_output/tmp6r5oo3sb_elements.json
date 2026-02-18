@@ -1,0 +1,679 @@
+[
+  {
+    "type": "UncategorizedText",
+    "element_id": "507f09eee894473eb0cb6cbdb74bbca9",
+    "text": "",
+    "metadata": {
+      "category_depth": 0,
+      "page_number": 1,
+      "text_as_html": "<div class=\"Page\" data-page-number=\"1\" />",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "tmp6r5oo3sb.pdf"
+    }
+  },
+  {
+    "type": "Header",
+    "element_id": "3b585e918ece4ba281cb03cac9331ab2",
+    "text": "ENTERPRISE SURVEYS",
+    "metadata": {
+      "category_depth": 1,
+      "page_number": 1,
+      "parent_id": "507f09eee894473eb0cb6cbdb74bbca9",
+      "text_as_html": "<header class=\"Header\"><h1 class=\"Title\">ENTERPRISE SURVEYS</h1></header>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "tmp6r5oo3sb.pdf"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "b0b06c075d2e431ab7e77ebcfffc28de",
+    "text": "",
+    "metadata": {
+      "category_depth": 1,
+      "page_number": 1,
+      "parent_id": "507f09eee894473eb0cb6cbdb74bbca9",
+      "text_as_html": "<section class=\"Section\" />",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "tmp6r5oo3sb.pdf"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "decd97c50f0c4d2c905c3c9024ad451b",
+    "text": "",
+    "metadata": {
+      "category_depth": 2,
+      "page_number": 1,
+      "parent_id": "b0b06c075d2e431ab7e77ebcfffc28de",
+      "text_as_html": "<div class=\"Column\" />",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "tmp6r5oo3sb.pdf"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "9798b8e193414b27882c456fa53a3835",
+    "text": "Economy Overview",
+    "metadata": {
+      "category_depth": 3,
+      "page_number": 1,
+      "parent_id": "decd97c50f0c4d2c905c3c9024ad451b",
+      "text_as_html": "<h2 class=\"Subtitle\">Economy Overview</h2>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "tmp6r5oo3sb.pdf"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "63bbc4fc5d9647c38054d0645a354d11",
+    "text": "Peru 2017",
+    "metadata": {
+      "category_depth": 3,
+      "page_number": 1,
+      "parent_id": "decd97c50f0c4d2c905c3c9024ad451b",
+      "text_as_html": "<p class=\"Paragraph\">Peru 2017</p>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "tmp6r5oo3sb.pdf"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "652a268deabb421bbdfbd81281231a9f",
+    "text": "Region: Latin America & Caribbean Population: 31,773,839 GNI per capita (US $): 5,950 Income Group: Upper Middle Income",
+    "metadata": {
+      "category_depth": 3,
+      "page_number": 1,
+      "parent_id": "decd97c50f0c4d2c905c3c9024ad451b",
+      "text_as_html": "<dl class=\"DefinitionList\"><span class=\"UncategorizedText\">Region:</span><span class=\"UncategorizedText\">Latin America & Caribbean</span><span class=\"UncategorizedText\">Population:</span><span class=\"UncategorizedText\">31,773,839</span><span class=\"UncategorizedText\">GNI per capita (US $):</span><span class=\"UncategorizedText\">5,950</span><span class=\"UncategorizedText\">Income Group:</span><span class=\"UncategorizedText\">Upper Middle Income</span></dl>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "tmp6r5oo3sb.pdf"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "586ddee623f54c87a22f3e99d28f9a15",
+    "text": "",
+    "metadata": {
+      "category_depth": 2,
+      "page_number": 1,
+      "parent_id": "b0b06c075d2e431ab7e77ebcfffc28de",
+      "text_as_html": "<div class=\"Column\" />",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "tmp6r5oo3sb.pdf"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "19c919fbb2744a8fadaafaae2f1d937b",
+    "text": "Introduction",
+    "metadata": {
+      "category_depth": 3,
+      "page_number": 1,
+      "parent_id": "586ddee623f54c87a22f3e99d28f9a15",
+      "text_as_html": "<h1 class=\"Heading\">Introduction</h1>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "tmp6r5oo3sb.pdf"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "d31d415eadd44aa2bdca97cd8a90a3d6",
+    "text": "The Enterprise Surveys (ES) focus on many aspects of the business environment. These factors can be accommodating or constraining for firms and play an important role in whether an economy\u2019s private sector will thrive or not. An accommodating business environment is one that encourages firms to operate efficiently. Such conditions strengthen incentives for firms to innovate and to increase productivity \u2014 key factors for sustainable development. A more productive private sector, in turn, expands employment and contributes taxes necessary for public investment in health, education, and other services. Questions contained in the ES aim at covering most of the topics mentioned above. The topics include infrastructure, trade, finance, regulations, taxes and business licensing, corruption, crime and informality, access to finance, innovation, labor, and perceptions about obstacles to doing business. The ES are conducted by the World Bank Group and its partners across all geographic regions and cover small, medium, and large firms. The size of the firm is determined by the number of employees: 5 to 19 (small), 20 to 99 (medium), and 100 or more (large). Firms with less than five employees are ineligible for the survey. Firms that are 100% state-owned are also ineligible. Partners for the ES have included the European Bank for Reconstruction and Development (EBRD), the European Investment Bank (EIB), and the UK\u2019s Department for International Development (DFID).",
+    "metadata": {
+      "category_depth": 3,
+      "page_number": 1,
+      "parent_id": "586ddee623f54c87a22f3e99d28f9a15",
+      "text_as_html": "<p class=\"NarrativeText\">The Enterprise Surveys (ES) focus on many aspects of the business environment. These factors can be accommodating or constraining for firms and play an important role in whether an economy\u2019s private sector will thrive or not. An accommodating business environment is one that encourages firms to operate efficiently. Such conditions strengthen incentives for firms to innovate and to increase productivity \u2014 key factors for sustainable development. A more productive private sector, in turn, expands employment and contributes taxes necessary for public investment in health, education, and other services. Questions contained in the ES aim at covering most of the topics mentioned above. The topics include infrastructure, trade, finance, regulations, taxes and business licensing, corruption, crime and informality, access to finance, innovation, labor, and perceptions about obstacles to doing business.</p><p class=\"NarrativeText\">The ES are conducted by the World Bank Group and its partners across all geographic regions and cover small, medium, and large firms. The size of the firm is determined by the number of employees: 5 to 19 (small), 20 to 99 (medium), and 100 or more (large). Firms with less than five employees are ineligible for the survey. Firms that are 100% state-owned are also ineligible. Partners for the ES have included the European Bank for Reconstruction and Development (EBRD), the European Investment Bank (EIB), and the UK\u2019s Department for International Development (DFID).</p>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "tmp6r5oo3sb.pdf"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "910630273ace43fa8ea01ad9d4f94dc7",
+    "text": "The surveys are administered to a representative sample 1 of firms in the non-agricultural, formal, private economy.",
+    "metadata": {
+      "category_depth": 3,
+      "page_number": 1,
+      "parent_id": "586ddee623f54c87a22f3e99d28f9a15",
+      "text_as_html": "<p class=\"NarrativeText\"><p class=\"Paragraph\">The surveys are administered to a representative sample</p><sub class=\"FootnoteReference\">1</sub><p class=\"Paragraph\">of firms in the non-agricultural, formal, private economy.</p></p>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "tmp6r5oo3sb.pdf"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "b5317a2b28db420aafb18993719213ab",
+    "text": "Sector coverage is defined consistently across all economies and includes the entire manufacturing sector and most services sectors: retail, wholesale, automotive repair, hotels and restaurants, transportation, storage, communications, construction, and IT. Public utilities, government services, health care, and financial services sectors are not included in the sample (Figure 1). The ES interview takes place with top managers and business owners. The ES are repeated approximately every four years for a particular economy (or region). By tracking changes in the business environment, policymakers and researchers can look at the effects of policy and regulatory reforms on firm performance. Repeated surveys aid in studying the evolution of the business environment and how it affects the dynamics of the private sector. This document summarizes the results of the Enterprise Survey for Peru. Business owners and top managers in 1,003 firms were interviewed between March 2017 and March 2018. Figure 2 provides a description of the sample breakdown across the three survey design categories: business sector, firm size, and location.",
+    "metadata": {
+      "category_depth": 3,
+      "page_number": 1,
+      "parent_id": "586ddee623f54c87a22f3e99d28f9a15",
+      "text_as_html": "<p class=\"NarrativeText\">Sector coverage is defined consistently across all economies and includes the entire manufacturing sector and most services sectors: retail, wholesale, automotive repair, hotels and restaurants, transportation, storage, communications, construction, and IT. Public utilities, government services, health care, and financial services sectors are not included in the sample (Figure 1). The ES interview takes place with top managers and business owners.</p><p class=\"NarrativeText\">The ES are repeated approximately every four years for a particular economy (or region). By tracking changes in the business environment, policymakers and researchers can look at the effects of policy and regulatory reforms on firm performance. Repeated surveys aid in studying the evolution of the business environment and how it affects the dynamics of the private sector.</p><p class=\"NarrativeText\">This document summarizes the results of the Enterprise Survey for Peru. Business owners and top managers in 1,003 firms were interviewed between March 2017 and March 2018. Figure 2 provides a description of the sample breakdown across the three survey design categories: business sector, firm size, and location.</p>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "tmp6r5oo3sb.pdf"
+    }
+  },
+  {
+    "type": "Image",
+    "element_id": "159fa5bad27348de89b4c09c95d5c6ae",
+    "text": "Figure 1: Sectors of the economy covered by the Enterprise Surveys Excluded Included SECTORS SECTORS Agriculture Manufacturing (all subsectors) Fishing Construction Mining Motor vehicles sales and repair Public utilities Wholesale Financial intermediation Retail Public administration Hotels and restaurants Education, health and social work Storage, transportation, and communications IT ADDITIONAL CRITERIA ADDITIONAL CRITERIA \u2022 < 5 employees \u2022 5+ employees \u2022 Informal firms \u2022 Formal (registered) firms \u2022 100% state-owned firms \u2022 Minimum of 1% private ownership",
+    "metadata": {
+      "category_depth": 1,
+      "page_number": 1,
+      "parent_id": "507f09eee894473eb0cb6cbdb74bbca9",
+      "text_as_html": "<figure class=\"Figure\"><figcaption class=\"Caption\">Figure 1: Sectors of the economy covered by the Enterprise Surveys</figcaption><table class=\"Table\"><thead><tr><th>Excluded</th><th>Included</th></tr></thead><tbody><tr><td>SECTORS</td><td>SECTORS</td></tr><tr><td>Agriculture</td><td>Manufacturing (all subsectors)</td></tr><tr><td>Fishing</td><td>Construction</td></tr><tr><td>Mining</td><td>Motor vehicles sales and repair</td></tr><tr><td>Public utilities</td><td>Wholesale</td></tr><tr><td>Financial intermediation</td><td>Retail</td></tr><tr><td>Public administration</td><td>Hotels and restaurants</td></tr><tr><td>Education, health and social work</td><td>Storage, transportation, and communications</td></tr><tr><td></td><td>IT</td></tr><tr><td>ADDITIONAL CRITERIA</td><td>ADDITIONAL CRITERIA</td></tr><tr><td>\u2022 &lt; 5 employees</td><td>\u2022 5+ employees</td></tr><tr><td>\u2022 Informal firms</td><td>\u2022 Formal (registered) firms</td></tr><tr><td>\u2022 100% state-owned firms</td><td>\u2022 Minimum of 1% private ownership</td></tr></tbody></table></figure>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "tmp6r5oo3sb.pdf"
+    }
+  },
+  {
+    "type": "Footer",
+    "element_id": "9489da845d194c1ba71eb27d4acbe777",
+    "text": "3",
+    "metadata": {
+      "category_depth": 1,
+      "page_number": 1,
+      "parent_id": "507f09eee894473eb0cb6cbdb74bbca9",
+      "text_as_html": "<footer class=\"Footer\"><span class=\"PageNumber\">3</span></footer>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "tmp6r5oo3sb.pdf"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "7b6112327ffa464d9bf7753dd550e01d",
+    "text": "",
+    "metadata": {
+      "category_depth": 0,
+      "page_number": 2,
+      "text_as_html": "<div class=\"Page\" data-page-number=\"2\" />",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "tmp6r5oo3sb.pdf"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "1144fd46f83e4788b6d3965bcf4f8786",
+    "text": "ENTERPRISE SURVEYS",
+    "metadata": {
+      "category_depth": 1,
+      "page_number": 2,
+      "parent_id": "7b6112327ffa464d9bf7753dd550e01d",
+      "text_as_html": "<h1 class=\"Title\">ENTERPRISE SURVEYS</h1>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "tmp6r5oo3sb.pdf"
+    }
+  },
+  {
+    "type": "Image",
+    "element_id": "bf696854d7ee43f58e17ba3cf4c5e98b",
+    "text": "Figure 2: Characteristics of firms surveyed Pie charts showing characteristics of firms surveyed by sector, size, and location.",
+    "metadata": {
+      "category_depth": 1,
+      "page_number": 2,
+      "parent_id": "7b6112327ffa464d9bf7753dd550e01d",
+      "text_as_html": "<figure class=\"Figure\"><figcaption class=\"Caption\">Figure 2: Characteristics of firms surveyed</figcaption><img class=\"Image\" alt=\"Pie charts showing characteristics of firms surveyed by sector, size, and location.\" /></figure>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "tmp6r5oo3sb.pdf"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "4077df9dab584b8d91786ce3a591812b",
+    "text": "Sector Food [165] Textiles & Garments [146] Other Manufacturing [240] Retail [133] Other Services [319]",
+    "metadata": {
+      "category_depth": 1,
+      "page_number": 2,
+      "parent_id": "7b6112327ffa464d9bf7753dd550e01d",
+      "text_as_html": "<ul class=\"UnorderedList\"><li class=\"ListItem\">Sector</li><li class=\"ListItem\">Food [165]</li><li class=\"ListItem\">Textiles & Garments [146]</li><li class=\"ListItem\">Other Manufacturing [240]</li><li class=\"ListItem\">Retail [133]</li><li class=\"ListItem\">Other Services [319]</li></ul>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "tmp6r5oo3sb.pdf"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "cbeb5d2a1f8a49f39fc0a5923b085752",
+    "text": "Size Small (5-19) [447] Medium (20-99) [320] Large (100+) [236]",
+    "metadata": {
+      "category_depth": 1,
+      "page_number": 2,
+      "parent_id": "7b6112327ffa464d9bf7753dd550e01d",
+      "text_as_html": "<ul class=\"UnorderedList\"><li class=\"ListItem\">Size</li><li class=\"ListItem\">Small (5-19) [447]</li><li class=\"ListItem\">Medium (20-99) [320]</li><li class=\"ListItem\">Large (100+) [236]</li></ul>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "tmp6r5oo3sb.pdf"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "0b5421d89eda4d87b763a378490660f3",
+    "text": "Location Lima [542] Arequipa [166] Trujillo [138] Chiclayo [116] Piura [41]",
+    "metadata": {
+      "category_depth": 1,
+      "page_number": 2,
+      "parent_id": "7b6112327ffa464d9bf7753dd550e01d",
+      "text_as_html": "<ul class=\"UnorderedList\"><li class=\"ListItem\">Location</li><li class=\"ListItem\">Lima [542]</li><li class=\"ListItem\">Arequipa [166]</li><li class=\"ListItem\">Trujillo [138]</li><li class=\"ListItem\">Chiclayo [116]</li><li class=\"ListItem\">Piura [41]</li></ul>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "tmp6r5oo3sb.pdf"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "3e18b1f32f7148aaa426f3a4d7bc9a7d",
+    "text": "Firms Characteristics",
+    "metadata": {
+      "category_depth": 1,
+      "page_number": 2,
+      "parent_id": "7b6112327ffa464d9bf7753dd550e01d",
+      "text_as_html": "<h2 class=\"Subtitle\">Firms Characteristics</h2>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "tmp6r5oo3sb.pdf"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "d872afd8b2e74d8b92faaeab6cab6d6d",
+    "text": "In addition to collecting information on the business environment and firm performance, the ES also collect information on characteristics of private firms. Figure 3 shows the distribution of firms in the private sector according to their age, measured by the number of years they have been in operation. The effect of the business environment on firm performance may depend on firms\u2019 experience and longevity. Also, older firms and young firms may differ in their ability to successfully navigate the business environment.",
+    "metadata": {
+      "category_depth": 1,
+      "page_number": 2,
+      "parent_id": "7b6112327ffa464d9bf7753dd550e01d",
+      "text_as_html": "<p class=\"NarrativeText\">In addition to collecting information on the business environment and firm performance, the ES also collect information on characteristics of private firms. Figure 3 shows the distribution of firms in the private sector according to their age, measured by the number of years they have been in operation. The effect of the business environment on firm performance may depend on firms\u2019 experience and longevity. Also, older firms and young firms may differ in their ability to successfully navigate the business environment.</p>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "tmp6r5oo3sb.pdf"
+    }
+  },
+  {
+    "type": "Image",
+    "element_id": "ae24e2bc94e845c7878203202672cc18",
+    "text": "Figure 3: Age distribution of firms Bar chart showing age distribution of firms.",
+    "metadata": {
+      "category_depth": 1,
+      "page_number": 2,
+      "parent_id": "7b6112327ffa464d9bf7753dd550e01d",
+      "text_as_html": "<figure class=\"Figure\"><figcaption class=\"Caption\">Figure 3: Age distribution of firms</figcaption><img class=\"Image\" alt=\"Bar chart showing age distribution of firms.\" /></figure>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "tmp6r5oo3sb.pdf"
+    }
+  },
+  {
+    "type": "PageNumber",
+    "element_id": "181ffd552a094a5ca4b042a18a6a2175",
+    "text": "4",
+    "metadata": {
+      "category_depth": 1,
+      "page_number": 2,
+      "parent_id": "7b6112327ffa464d9bf7753dd550e01d",
+      "text_as_html": "<span class=\"PageNumber\">4</span>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "tmp6r5oo3sb.pdf"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "2e1ea8a2a2b64109bf9c831c6224f1b5",
+    "text": "",
+    "metadata": {
+      "category_depth": 0,
+      "page_number": 3,
+      "text_as_html": "<div class=\"Page\" data-page-number=\"1\" />",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "tmp6r5oo3sb.pdf"
+    }
+  },
+  {
+    "type": "Header",
+    "element_id": "863bdc27a59245008109e8be78c53316",
+    "text": "ENTERPRISE SURVEYS",
+    "metadata": {
+      "category_depth": 1,
+      "page_number": 3,
+      "parent_id": "2e1ea8a2a2b64109bf9c831c6224f1b5",
+      "text_as_html": "<header class=\"Header\"><h1 class=\"Title\">ENTERPRISE SURVEYS</h1></header>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "tmp6r5oo3sb.pdf"
+    }
+  },
+  {
+    "type": "UncategorizedText",
+    "element_id": "0f6d4146450f4346af562d1e74d349b6",
+    "text": "",
+    "metadata": {
+      "category_depth": 1,
+      "page_number": 3,
+      "parent_id": "2e1ea8a2a2b64109bf9c831c6224f1b5",
+      "text_as_html": "<div class=\"Column\" />",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "tmp6r5oo3sb.pdf"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "893be6385bba404280ff717a422cb97f",
+    "text": "Figure 4 exhibits the percentage of female participation in employment, in top management and in firm ownership, compared to the equivalent percentages for the region and for economies with similar income levels. Female inclusion in economic activity is necessary for promoting shared prosperity, one of the twin development goals of the World Bank Group.",
+    "metadata": {
+      "category_depth": 2,
+      "page_number": 3,
+      "parent_id": "0f6d4146450f4346af562d1e74d349b6",
+      "text_as_html": "<p class=\"Paragraph\">Figure 4 exhibits the percentage of female participation in employment, in top management and in firm ownership, compared to the equivalent percentages for the region and for economies with similar income levels. Female inclusion in economic activity is necessary for promoting shared prosperity, one of the twin development goals of the World Bank Group.</p>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "tmp6r5oo3sb.pdf"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "b7b1ee70887146c987cb588448ebbb43",
+    "text": "Figure 4: Female participation in employment, top management and ownership",
+    "metadata": {
+      "category_depth": 2,
+      "page_number": 3,
+      "parent_id": "0f6d4146450f4346af562d1e74d349b6",
+      "text_as_html": "<h2 class=\"Subtitle\">Figure 4: Female participation in employment, top management and ownership</h2>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "tmp6r5oo3sb.pdf"
+    }
+  },
+  {
+    "type": "Image",
+    "element_id": "66246967d9c241eea1261a8ec75817ae",
+    "text": "Bar chart showing female participation in employment, top management and ownership % Employees that are female, % Firms w/ a female top manager, % Firms w/ female participation in ownership",
+    "metadata": {
+      "category_depth": 2,
+      "page_number": 3,
+      "parent_id": "0f6d4146450f4346af562d1e74d349b6",
+      "text_as_html": "<figure class=\"Figure\"><img class=\"Image\" alt=\"Bar chart showing female participation in employment, top management and ownership\" src=\"figure4.png\" /><figcaption class=\"Caption\">% Employees that are female, % Firms w/ a female top manager, % Firms w/ female participation in ownership</figcaption></figure>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "tmp6r5oo3sb.pdf"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "822cfffaf57e40ff86c19d982eb63172",
+    "text": "The incidence of training is measured by the percent of firms that offer formal training and the intensity of training is measured by the share of workers receiving training in the manufacturing sector.",
+    "metadata": {
+      "category_depth": 2,
+      "page_number": 3,
+      "parent_id": "0f6d4146450f4346af562d1e74d349b6",
+      "text_as_html": "<p class=\"Paragraph\">The incidence of training is measured by the percent of firms that offer formal training and the intensity of training is measured by the share of workers receiving training in the manufacturing sector.</p>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "tmp6r5oo3sb.pdf"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "578c3f0f5ac04bb9887ad46089432518",
+    "text": "Figure 6: Within firms offering training, proportion of workers trained*",
+    "metadata": {
+      "category_depth": 2,
+      "page_number": 3,
+      "parent_id": "0f6d4146450f4346af562d1e74d349b6",
+      "text_as_html": "<h2 class=\"Subtitle\">Figure 6: Within firms offering training, proportion of workers trained*</h2>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "tmp6r5oo3sb.pdf"
+    }
+  },
+  {
+    "type": "Image",
+    "element_id": "7da59460505649b8b487d745f5b48c2d",
+    "text": "Bar chart showing proportion of workers trained within firms offering training * only for manufacturing firms",
+    "metadata": {
+      "category_depth": 2,
+      "page_number": 3,
+      "parent_id": "0f6d4146450f4346af562d1e74d349b6",
+      "text_as_html": "<figure class=\"Figure\"><img class=\"Image\" alt=\"Bar chart showing proportion of workers trained within firms offering training\" src=\"figure6.png\" /><figcaption class=\"Caption\">* only for manufacturing firms</figcaption></figure>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "tmp6r5oo3sb.pdf"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "fdbb47cda3c4443097b41d98f348b816",
+    "text": "Firm Performance",
+    "metadata": {
+      "category_depth": 2,
+      "page_number": 3,
+      "parent_id": "0f6d4146450f4346af562d1e74d349b6",
+      "text_as_html": "<h1 class=\"Heading\">Firm Performance</h1>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "tmp6r5oo3sb.pdf"
+    }
+  },
+  {
+    "type": "NarrativeText",
+    "element_id": "a6df2fe17c11473b94543e22d23766aa",
+    "text": "If an economy\u2019s business environment is supportive and competitive, resources are often channeled to the most productive uses and firms invest to further increase their productivity. Using the responses to questions on annual sales and the total number of permanent full-time employees, both in the last fiscal year and three fiscal years earlier, growth measures can be computed for each firm. Figure 7 displays the resulting annual growth rate in employment and in real sales. By looking at business environment measures in conjunction with available performance measures, policymakers can determine which aspects of the business environment may be impeding or enabling the growth of the private sector.",
+    "metadata": {
+      "category_depth": 2,
+      "page_number": 3,
+      "parent_id": "0f6d4146450f4346af562d1e74d349b6",
+      "text_as_html": "<p class=\"Paragraph\">If an economy\u2019s business environment is supportive and competitive, resources are often channeled to the most productive uses and firms invest to further increase their productivity. Using the responses to questions on annual sales and the total number of permanent full-time employees, both in the last fiscal year and three fiscal years earlier, growth measures can be computed for each firm. Figure 7 displays the resulting annual growth rate in employment and in real sales. By looking at business environment measures in conjunction with available performance measures, policymakers can determine which aspects of the business environment may be impeding or enabling the growth of the private sector.</p>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "tmp6r5oo3sb.pdf"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "3e4dbf256f434e0b8f7fb3f405293ed8",
+    "text": "Figure 5: Percentage of firms offering formal training",
+    "metadata": {
+      "category_depth": 2,
+      "page_number": 3,
+      "parent_id": "0f6d4146450f4346af562d1e74d349b6",
+      "text_as_html": "<h2 class=\"Subtitle\">Figure 5: Percentage of firms offering formal training</h2>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "tmp6r5oo3sb.pdf"
+    }
+  },
+  {
+    "type": "Image",
+    "element_id": "58c304cadbef4c4f85ca44c2ad9549af",
+    "text": "Bar chart showing percentage of firms offering formal training",
+    "metadata": {
+      "category_depth": 2,
+      "page_number": 3,
+      "parent_id": "0f6d4146450f4346af562d1e74d349b6",
+      "text_as_html": "<figure class=\"Figure\"><img class=\"Image\" alt=\"Bar chart showing percentage of firms offering formal training\" src=\"figure5.png\" /></figure>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "tmp6r5oo3sb.pdf"
+    }
+  },
+  {
+    "type": "Title",
+    "element_id": "603d2e2f067242b5879412b47e682fb3",
+    "text": "Figure 7: Annual employment and sales growth",
+    "metadata": {
+      "category_depth": 2,
+      "page_number": 3,
+      "parent_id": "0f6d4146450f4346af562d1e74d349b6",
+      "text_as_html": "<h2 class=\"Subtitle\">Figure 7: Annual employment and sales growth</h2>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "tmp6r5oo3sb.pdf"
+    }
+  },
+  {
+    "type": "Image",
+    "element_id": "6fdd6584029245f39a63ab72b9a45891",
+    "text": "Bar chart showing annual employment and sales growth",
+    "metadata": {
+      "category_depth": 2,
+      "page_number": 3,
+      "parent_id": "0f6d4146450f4346af562d1e74d349b6",
+      "text_as_html": "<figure class=\"Figure\"><img class=\"Image\" alt=\"Bar chart showing annual employment and sales growth\" src=\"figure7.png\" /></figure>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "tmp6r5oo3sb.pdf"
+    }
+  },
+  {
+    "type": "Footer",
+    "element_id": "181ba99901044a65adec0f6002c8d635",
+    "text": "5",
+    "metadata": {
+      "category_depth": 1,
+      "page_number": 3,
+      "parent_id": "2e1ea8a2a2b64109bf9c831c6224f1b5",
+      "text_as_html": "<footer class=\"Footer\"><span class=\"PageNumber\">5</span></footer>",
+      "languages": [
+        "eng"
+      ],
+      "filetype": "application/pdf",
+      "partitioner_type": "vlm_partition",
+      "filename": "tmp6r5oo3sb.pdf"
+    }
+  }
+]

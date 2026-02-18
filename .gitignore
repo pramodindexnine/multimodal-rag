@@ -1,0 +1,7 @@
+.env
+__pycache__/
+.venv/
+.vscode/
+src/__pycache__/
+static/
+test.ipynb
